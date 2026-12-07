@@ -1,0 +1,19 @@
+# Audio
+persist.vendor.audio.sw_offload=true
+
+# Bluetooth
+bluetooth.device_id.product_id=16668
+persist.bluetooth.sw_offload=true
+
+# Device family
+ro.build.device_family=PKK4CGY44CS49YI4
+
+# Quick start
+ro.quick_start.device_id=kodiak
+
+# Pixel 11 Pro XL (stock CP4A.261205.008.B2)
+bluetooth.profile.tmap.broadcast_media_receiver.enabled=true
+mmd.zram.writeback.partition_name=userdata_exp.zram
+persist.bluetooth.extended_dump_on_fail.enabled=true
+ro.appsearch.feature.override_isolated_storage_migration_freeze=true
+ro.camera.default_app_social_media_parity_enabled=true

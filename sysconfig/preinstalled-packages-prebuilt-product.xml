@@ -16,22 +16,6 @@
         <install-in user-type="android.os.usertype.profile.MANAGED" />
         <install-in user-type="android.os.usertype.profile.PRIVATE" />
     </install-in-user-type>
-    <install-in-user-type package="com.samsung.slsi.telephony.oem.oemrilhookservice">
-        <install-in user-type="SYSTEM" />
-        <install-in user-type="FULL" />
-    </install-in-user-type>
-    <install-in-user-type package="com.samsung.slsi.telephony.oemril">
-        <install-in user-type="SYSTEM" />
-        <install-in user-type="FULL" />
-    </install-in-user-type>
-    <install-in-user-type package="com.shannon.imsservice">
-        <install-in user-type="SYSTEM" />
-        <install-in user-type="FULL" />
-    </install-in-user-type>
-    <install-in-user-type package="com.shannon.rcsservice">
-        <install-in user-type="SYSTEM" />
-        <install-in user-type="FULL" />
-    </install-in-user-type>
     <install-in-user-type package="com.verizon.services">
         <install-in user-type="SYSTEM" />
         <install-in user-type="FULL" />
@@ -55,7 +39,7 @@
     <install-in-user-type package="com.google.android.satellite">
         <install-in user-type="SYSTEM" />
     </install-in-user-type>
-    <install-in-user-type package="com.samsung.slsi.telephony.satelliteservice">
+    <install-in-user-type package="com.mediatek.satellite.service">
         <install-in user-type="SYSTEM" />
     </install-in-user-type>
     <install-in-user-type package="com.google.android.tetheringentitlement">

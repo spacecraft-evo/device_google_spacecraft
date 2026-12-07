@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Indicate available EM_VALUE options -->
+    <integer-array name="config_availableEMValueOptions">
+        <item>0</item>
+        <item>1</item>
+    </integer-array>
+
+    <array name="config_angleDenyList">
+        <item>net.kishonti.gfxbench</item>
+        <item>net.kishonti.gfxbench.vulkan.v50005.corporate</item>
+        <item>net.kishonti.gfxbench.vulkan.v50100.corporate</item>
+        <item>com.miHoYo.GenshinImpact</item>
+        <item>com.miHoYo.GenshinImpact.vn</item>
+        <item>com.miHoYo.genshinimpactcb</item>
+        <item>com.miHoYo.enterprise.HK4E2</item>
+        <item>com.blizzard.diablo.immortal</item>
+        <item>com.zhiliaoapp.musically</item>
+        <item>com.ss.android.ugc.trill</item>
+        <item>com.betterment</item>
+        <item>com.lilithgames.xgame.gp</item>
+        <item>com.farlightgames.xgame.gp.kr</item>
+        <item>com.farlightgames.xgame.gp.jp</item>
+        <item>com.farlightgames.xgame.gp.tw</item>
+        <item>com.farlightgames.xgame.gp.vn</item>
+        <item>com.nianticlabs.monsterhunter</item>
+        <item>com.netmarble.enngb</item>
+        <item>com.netmarble.enn</item>
+        <item>com.netmarble.ennt</item>
+        <item>com.nexon.hit2</item>
+        <item>com.nexon.hit2tw</item>
+        <item>com.nexon.hit2jp</item>
+        <item>com.miHoYo.bh3oversea</item>
+        <item>com.miHoYo.bh3global</item>
+        <item>com.miHoYo.bh3rdJP</item>
+        <item>com.miHoYo.bh3oversea_vn</item>
+        <item>com.miHoYo.bh3tw</item>
+    </array>
+
+    <array name="config_notificationPriorityLightColorsMap">
+        <item>teal,#00D4A3</item>
+        <item>yellow,#DEA902</item>
+        <item>pink,#EE2496</item>
+        <item>purple,#8465F2</item>
+        <item>white,#FFFFFF</item>
+    </array>
+
+    <array name="config_serviceStateLocationAllowedPackages">
+        <item>com.android.phone</item>
+        <item>com.android.imsstack</item>
+    </array>
+
+    <bool name="config_smma_notification_supported_over_ims">true</bool>
+
+    <bool name="config_smppsim_response_via_ims">true</bool>
+
+    <bool name="config_stk_sms_send_support">true</bool>
+
+    <bool name="config_stk_sms_tp_mr_handling">true</bool>
+
+    <color name="config_notificationPriorityLightColorDefault">#ff00d4a3</color>
+</resources>

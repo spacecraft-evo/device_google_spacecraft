@@ -1,1 +1,1 @@
-require board=caiman|komodo|tokay
+require board=kodiak|kodiak_2

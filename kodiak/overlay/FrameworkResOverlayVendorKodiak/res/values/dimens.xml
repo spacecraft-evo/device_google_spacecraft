@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Height of the status bar in portrait.
+         Do not read this dimen directly. Use {@link SystemBarUtils#getStatusBarHeight} instead.
+         -->
+    <dimen name="status_bar_height_portrait">72dp</dimen>
+
+    <!-- Default radius of the software rounded corners. -->
+    <dimen name="rounded_corner_radius">153px</dimen>
+
+    <!-- Radius of the software rounded corners at the top of the display in its natural
+        orientation. If zero, the value of rounded_corner_radius is used. -->
+    <dimen name="rounded_corner_radius_top">153px</dimen>
+
+    <!-- Radius of the software rounded corners at the bottom of the display in its natural
+        orientation. If zero, the value of rounded_corner_radius is used. -->
+    <dimen name="rounded_corner_radius_bottom">153px</dimen>
+
+    <array name="config_gnssParameters">
+        <item>ENABLE_NI_SUPL_MESSAGE_INJECTION_BOOL=true</item>
+        <item>LONGTERM_PSDS_SERVER_1=https://agnss.goog/pad/mtk/prod/1/LTEPO.DAT</item>
+        <item>NORMAL_PSDS_SERVER=https://agnss.goog/pad/mtk/prod/1/NAV.DAT</item>
+        <item>REALTIME_PSDS_SERVER=https://agnss.goog/pad/mtk/prod/1/STEPO.DAT</item>
+    </array>
+
+    <bool name="config_appResolutionSwitchVoteDisabled">true</bool>
+
+    <bool name="config_disable_video_capability_when_wfc_off">true</bool>
+
+    <bool name="config_displayWhiteBalanceHighLightAmbientDisabled">true</bool>
+
+    <bool name="config_highBrightnessModeControllerOverridden">true</bool>
+
+    <bool name="config_screen_off_udfps_default_on">true</bool>
+
+    <bool name="config_stk_send_ussd_by_telephony">true</bool>
+
+    <bool name="config_stk_set_up_call_by_telephony">true</bool>
+
+    <bool name="config_supportAudioSourceUnprocessed">true</bool>
+</resources>

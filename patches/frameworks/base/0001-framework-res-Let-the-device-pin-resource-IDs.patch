@@ -1,0 +1,49 @@
+From 785c3a6eb0f3b8fa12e83a3484f0a068c356b565 Mon Sep 17 00:00:00 2001
+From: Luuxis <61792917+luuxis@users.noreply.github.com>
+Date: Sun, 6 Dec 2026 21:53:48 +0100
+Subject: [PATCH] framework-res: Let the device pin resource IDs
+
+---
+ core/res/Android.bp | 19 ++++++++++++++++++-
+ 1 file changed, 18 insertions(+), 1 deletion(-)
+
+diff --git a/core/res/Android.bp b/core/res/Android.bp
+index 438c50a..f21e5f8 100644
+--- a/core/res/Android.bp
++++ b/core/res/Android.bp
+@@ -102,7 +102,15 @@ genrule {
+         "$(location soong_zip) -o $(out) -C $$RES_DIR -D $$RES_DIR",
+ }
+ 
+-android_app {
++soong_config_module_type {
++    name: "framework_res_android_app",
++    module_type: "android_app",
++    config_namespace: "framework_res",
++    value_variables: ["stable_ids"],
++    properties: ["aaptflags"],
++}
++
++framework_res_android_app {
+     name: "framework-res",
+     use_resource_processor: false,
+     sdk_version: "core_platform",
+@@ -139,6 +147,15 @@ android_app {
+         "--enable-sparse-encoding",
+     ],
+ 
++    soong_config_variables: {
++        stable_ids: {
++            aaptflags: [
++                "--stable-ids",
++                "%s",
++            ],
++        },
++    },
++
+     resource_zips: [
+         ":remote-color-resources-arsc-zip",
+     ],
+-- 
+2.54.0 (Apple Git-157)
+

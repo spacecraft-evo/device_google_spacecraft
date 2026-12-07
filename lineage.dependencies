@@ -1,10 +1,10 @@
 [
   {
-    "repository": "android_device_google_zumapro",
-    "target_path": "device/google/zumapro"
+    "repository": "device_google_malibu",
+    "target_path": "device/google/malibu"
   },
   {
-    "repository": "android_device_google_caimito-kernels",
-    "target_path": "device/google/caimito-kernels"
+    "repository": "google_spacecraft-kernels",
+    "target_path": "device/google/spacecraft-kernels"
   }
 ]

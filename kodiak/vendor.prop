@@ -1,0 +1,84 @@
+# Bluetooth
+persist.vendor.bluetooth.thread_dispatcher.enabled=true
+
+# DCK
+ro.gms.dck.eligible_wcc=3
+
+# Display
+ro.vendor.primarydisplay.preferred_mode=1080x2404x120@120
+ro.vendor.primarydisplay.xrr.blocking_zone.min_refresh_rate_by_nits=5:120
+ro.vendor.primarydisplay.xrr.feat_present_timeout_enabled=true
+ro.vendor.primarydisplay.xrr.feat_refresh_rate_throttling_enabled=true
+ro.vendor.primarydisplay.xrr.has_proximity_sensor=true
+ro.vendor.primarydisplay.xrr.version=2.1
+ro.vendor.primarydisplay.xrr.vrr_expected_present.headsup_ns=30000000
+ro.vendor.primarydisplay.xrr.vrr_expected_present.timeout_ns=500000000
+
+# Fingerprint
+log.tag.QFP=3
+persist.vendor.qfp.enable_setprop=0
+
+# Media
+ro.odm.build.media_performance_class=37
+
+# SVN
+ro.vendor.build.svn=18
+
+# Vibrator
+persist.vendor.vibrator.hal.pwle.frequency.min_hz=50.0
+ro.vendor.vibrator.hal.bl.factor=1.1
+ro.vendor.vibrator.hal.damping.q.factor=9.27
+ro.vendor.vibrator.hal.device.mass=0.227
+ro.vendor.vibrator.hal.dvl.lra.f0.v=1.4
+ro.vendor.vibrator.hal.dvl.peq.coefficients=FF270,E007BB,100704,F0068C,1FF845,100000
+ro.vendor.vibrator.hal.dvl.q.factor=3
+ro.vendor.vibrator.hal.loc.coeff=3.294
+vendor.audio.hapticgenerator.distortion.output.gain=0.48
+
+# Wi-Fi
+ro.vendor.wifi.model=bcm4390
+
+# Pixel 11 Pro XL (stock CP4A.261205.008.B2)
+debug.c2.use_dmabufheaps=1
+debug.hwc.disable_uncomp_rot_yuv=true
+debug.renderengine.graphite=true
+debug.sf.early.sf.duration.experimental=11600000
+debug.sf.earlyGl.sf.duration.experimental=11600000
+debug.sf.late.sf.duration.experimental=7500000
+persist.graphics.egl=angle
+persist.vendor.radio.mtk_dsbp_support=3
+persist.vendor.radio.mtk_ps2_rat=N/L/W/G
+persist.vendor.sys.modem.logging.br_size=220
+remote_provisioning.strongbox.rkp_only=1
+ro.camera.notify_nfc=1
+ro.crypto.hw_wrapped_keys.kdf=kdf4
+ro.egl.blobcache.multifile_dir_suffix=.pixel
+ro.vendor.display.displayport.min_dpu_clock=267
+ro.vendor.display.dpu_devfreq.name=dpu_clamp
+ro.vendor.display.fault_handling_supported=true
+ro.vendor.display.g2d_devfreq.name=g2d_clamp
+ro.vendor.display.gmc_devfreq.name=gmc_clamp
+ro.vendor.gpu.dataspace=1
+ro.vendor.imsmediahal.proxylibpath=libimsmediahalproxy_mtk.so
+ro.vendor.mtk_external_sim_support=1
+ro.vendor.mtk_lte_support=1
+ro.vendor.mtk_mipc_support=1
+ro.vendor.mtk_protocol1_rat_config=I/N/Lf/Lt/W/G
+ro.vendor.mtk_ps1_rat=I/N/Lf/Lt/W/G
+ro.vendor.mtk_sim_card_onoff=3
+ro.vendor.mtk_thin_md_telephony_support_mode=2
+ro.vendor.primarydisplay.xrr.feat_display_mode_manager_enabled=true
+ro.vendor.storage.super_partition_warn_limit=9274654720
+vendor.agps.submarine.mode=0
+vendor.audio.hapticgenerator.actuator_mass=0.00299
+vendor.audio.hapticgenerator.displacement_limit=0.0006
+vendor.audio.hapticgenerator.energy_threshold_scale=0.8
+vendor.audio.hapticgenerator.excursion_protection.enabled=true
+vendor.audio.hapticgenerator.haptic_equalizer.center_frequencies=41.77,41.77,131.71,381.15,381.15,576.42,576.42,659.1
+vendor.audio.hapticgenerator.haptic_equalizer.enabled=true
+vendor.audio.hapticgenerator.haptic_equalizer.gains_db=3.0307,3.0307,12.2625,0.7042,0.7042,3.4377,3.4377,5.1194
+vendor.audio.hapticgenerator.haptic_equalizer.quality_factors=1.747,1.747,11.204,3.126,3.126,1.641,1.641,12.564
+vendor.audio.hapticgenerator.inductance=0.0002
+vendor.audio.hapticgenerator.redc=12.6
+vendor.edgetpu.tflite_delegate.default_runtime_backend=tachyon
+vendor.gps.aol.collect.thinmd=true
