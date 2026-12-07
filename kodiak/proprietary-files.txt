@@ -8,8 +8,6 @@ product/priv-app/SCONE/SCONE.apk;PRESIGNED
 
 # AiAi
 product/priv-app/AICorePrebuilt-aicore_20260703.00_RC01/AICorePrebuilt-aicore_20260703.00_RC01.apk;PRESIGNED
-product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk;PRESIGNED
-product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2026/DevicePersonalizationAiAiPrebuiltPixel2026.apk;PRESIGNED
 
 # Audio
 product/etc/ambient/matcher_tah.leveldb
@@ -174,7 +172,6 @@ system_ext/framework/malibu-plugin-provider.jar
 product/etc/default-permissions/default-permissions-com.google.android.mosey.xml
 product/etc/permissions/privapp-permissions-com.google.android.mosey.xml
 product/etc/sysconfig/hiddenapi-allowlist-mosey.xml
-product/priv-app/MoseyApp/MoseyApp.apk
 system_ext/bin/mosey_server
 system_ext/etc/init/mosey.rc
 system_ext/etc/permissions/com.google.android.moseylib.xml
