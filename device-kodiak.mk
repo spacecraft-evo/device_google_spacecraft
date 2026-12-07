@@ -31,6 +31,8 @@ PRODUCT_PACKAGES += \
     android.hardware.telephony.ims.prebuilt.xml
 
 # Overlays
+DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay-evolution
+
 PRODUCT_PACKAGES += \
     FrameworkResOverlayProductSpacecraft \
     FrameworkResOverlayVendorSpacecraft \
