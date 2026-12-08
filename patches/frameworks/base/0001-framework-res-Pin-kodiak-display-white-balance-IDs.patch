@@ -1,0 +1,36 @@
+From 19ea009f93851590a39c3c05003d85bd1ac50b17 Mon Sep 17 00:00:00 2001
+From: Luuxis <61792917+luuxis@users.noreply.github.com>
+Date: Tue, 8 Dec 2026 01:29:46 +0100
+Subject: [PATCH] framework-res: Pin kodiak display white balance IDs
+
+---
+ core/res/res/values/symbols.xml | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/core/res/res/values/symbols.xml b/core/res/res/values/symbols.xml
+index b06b74b4..b0f2a017 100644
+--- a/core/res/res/values/symbols.xml
++++ b/core/res/res/values/symbols.xml
+@@ -4689,8 +4689,8 @@
+ 
+   <!-- Display White-Balance -->
+   <java-symbol type="integer" name="config_displayWhiteBalanceBrightnessSensorRate" />
+-  <java-symbol type="integer" name="config_displayWhiteBalanceBrightnessFilterHorizon" id="0x010e008a" />
+-  <java-symbol type="dimen" name="config_displayWhiteBalanceBrightnessFilterIntercept" id="0x0105010e" />
++  <java-symbol type="integer" name="config_displayWhiteBalanceBrightnessFilterHorizon" id="0x010e0095" />
++  <java-symbol type="dimen" name="config_displayWhiteBalanceBrightnessFilterIntercept" id="0x01050109" />
+   <java-symbol type="string" name="config_displayWhiteBalanceColorTemperatureSensorName" />
+   <java-symbol type="integer" name="config_displayWhiteBalanceColorTemperatureSensorRate" />
+   <java-symbol type="integer" name="config_displayWhiteBalanceColorTemperatureFilterHorizon" />
+@@ -4744,7 +4744,7 @@
+ 
+   <!-- For high refresh rate displays -->
+   <java-symbol type="integer" name="config_defaultRefreshRate" />
+-  <java-symbol type="integer" name="config_defaultPeakRefreshRate" />
++  <java-symbol type="integer" name="config_defaultPeakRefreshRate" id="0x010e0082" />
+   <java-symbol type="integer" name="config_externalDisplayPeakRefreshRate" />
+   <java-symbol type="integer" name="config_externalDisplayPeakWidth" />
+   <java-symbol type="integer" name="config_externalDisplayPeakHeight" />
+-- 
+2.54.0 (Apple Git-157)
+
